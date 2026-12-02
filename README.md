@@ -4,13 +4,13 @@
 > This English version is a faithful translation of it; if the two ever diverge, the
 > Portuguese version prevails.
 
-**Application:** Sinal Verde: Simulado Detran
-**Google Play identifier:** `com.talero.sinalverde`
-**Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-**Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501
-**Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
-**Contact:** talero.dev@gmail.com
-**Public address of this policy:** https://github.com/talero-dev/sinalverde-privacy-policy
+- **Application:** Sinal Verde: Simulado Detran
+- **Google Play identifier:** `com.talero.sinalverde`
+- **Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
+- **Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501
+- **Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
+- **Contact:** talero.dev@gmail.com
+- **Public address of this policy:** https://github.com/talero-dev/sinalverde-privacy-policy
 
 ---
 
@@ -260,8 +260,7 @@ withdraw consent at any time — without affecting what was already done on that
 - We carry out no profiling with legal effects on you.
 - Talero Apps is established in Georgia, outside the EU, the EEA and the UK. We have
   not designated a representative under Art. 27 GDPR or Art. 27 UK GDPR; you can
-  contact us directly at **talero.dev@gmail.com**. Messages you send us by e-mail are handled by us
-  in Georgia.
+  contact us directly at **talero.dev@gmail.com**.
 
 ### 8.2 United States
 
@@ -338,17 +337,17 @@ Material changes will be announced inside the application.
 
 Questions, requests to exercise your rights, or complaints:
 
-**Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-**Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501
-**Location:** Tbilisi, Georgia — postal address available on request at talero.dev@gmail.com
-**Privacy contact:** talero.dev@gmail.com
+- **Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
+- **Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501
+- **Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
+- **Privacy contact:** talero.dev@gmail.com
 
 ---
 
-**Last updated: 2 December 2026**
-**Document version: 1.0.1 — corresponds to application version 1.0.0 (versionCode 10000)**
+- **Last updated:** December 2, 2026
+- **Document version:** 1.0.1 — corresponds to application version 1.0.0 (versionCode 10000)
 
-Changes in version 1.0.1 (2 December 2026): operator identity updated to the Georgian
+Changes in version 1.0.1 (December 2, 2026): operator identity updated to the Georgian
 individual entrepreneur (Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps);
 no change to the data collected.
 
@@ -356,13 +355,13 @@ no change to the data collected.
 
 # Política de Privacidade (Português) — Sinal Verde: Simulado Detran
 
-**Aplicativo:** Sinal Verde: Simulado Detran
-**Identificador na Google Play:** `com.talero.sinalverde`
-**Responsável pelo tratamento (controlador):** Individual Entrepreneur LEU KRASOUSKI, sob o nome comercial Talero Apps
-**Registro:** Registro de Empreendedores da Geórgia (Agência Nacional do Registro Público), número de identificação 306553501
-**Localização:** Tbilisi, Geórgia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
-**Contato:** talero.dev@gmail.com
-**Endereço público desta política:** https://github.com/talero-dev/sinalverde-privacy-policy
+- **Aplicativo:** Sinal Verde: Simulado Detran
+- **Identificador na Google Play:** `com.talero.sinalverde`
+- **Responsável pelo tratamento (controlador):** Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial Talero Apps
+- **Registro:** Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número de identificação 306553501
+- **Localização:** Tbilisi, Geórgia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
+- **Contato:** talero.dev@gmail.com
+- **Endereço público desta política:** https://github.com/talero-dev/sinalverde-privacy-policy
 
 ---
 
@@ -388,11 +387,11 @@ Esta política explica como o aplicativo **Sinal Verde: Simulado Detran** trata 
 Ela vale para o aplicativo Android distribuído na Google Play sob o identificador
 `com.talero.sinalverde` e para nenhum outro serviço.
 
-O Sinal Verde é publicado por **Individual Entrepreneur LEU KRASOUSKI, sob o nome
-comercial Talero Apps**, empreendedor individual registrado no Registro de
-Empreendedores da Geórgia (Agência Nacional do Registro Público) sob o número de
-identificação 306553501, com sede em Tbilisi, Geórgia. Nesta política, "nós" e
-"Talero Apps" se referem a esse empreendedor individual. Nosso endereço postal está
+O Sinal Verde é publicado por **Individual Entrepreneur LEU KRASOUSKI, que atua sob o
+nome comercial Talero Apps**, empresário individual registrado no Registro de
+Empresários da Geórgia (Agência Nacional do Registro Público) sob o número de
+identificação 306553501, estabelecido em Tbilisi, Geórgia. Nesta política, "nós" e
+"Talero Apps" se referem a esse empresário individual. Nosso endereço postal está
 disponível mediante solicitação em **talero.dev@gmail.com**.
 
 O Sinal Verde é um **aplicativo independente de estudo**. Ele **não tem vínculo** com
@@ -619,8 +618,7 @@ consentimento a qualquer momento — sem prejuízo do que já foi feito com base
 - Não realizamos definição de perfil com efeitos jurídicos sobre você.
 - A Talero Apps está estabelecida na Geórgia, fora da UE, do EEE e do Reino Unido.
   Não designamos representante nos termos do art. 27 do GDPR nem do art. 27 do
-  UK GDPR; você pode falar diretamente conosco pelo e-mail **talero.dev@gmail.com**. As mensagens
-  que você nos enviar por e-mail são tratadas por nós na Geórgia.
+  UK GDPR; você pode falar diretamente conosco pelo e-mail **talero.dev@gmail.com**.
 
 ### 8.2 Estados Unidos
 
@@ -702,16 +700,16 @@ aplicativo.
 
 Dúvidas, pedidos de exercício de direitos ou reclamações:
 
-**Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, sob o nome comercial Talero Apps
-**Registro:** Registro de Empreendedores da Geórgia (Agência Nacional do Registro Público), número de identificação 306553501
-**Localização:** Tbilisi, Geórgia — endereço postal disponível mediante solicitação em talero.dev@gmail.com
-**Contato de privacidade:** talero.dev@gmail.com
+- **Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial Talero Apps
+- **Registro:** Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número de identificação 306553501
+- **Localização:** Tbilisi, Geórgia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
+- **Contato de privacidade:** talero.dev@gmail.com
 
 ---
 
-**Última atualização: 2 de dezembro de 2026**
-**Versão do documento: 1.0.1 — corresponde à versão 1.0.0 (versionCode 10000) do aplicativo**
+- **Última atualização:** 2 de dezembro de 2026
+- **Versão do documento:** 1.0.1 — corresponde à versão 1.0.0 (versionCode 10000) do aplicativo
 
 Alterações na versão 1.0.1 (2 de dezembro de 2026): identidade do operador atualizada
-para o empreendedor individual georgiano (Individual Entrepreneur LEU KRASOUSKI, sob o
-nome comercial Talero Apps); nenhuma mudança nos dados coletados.
+para o empresário individual georgiano (Individual Entrepreneur LEU KRASOUSKI, que atua
+sob o nome comercial Talero Apps); nenhuma mudança nos dados coletados.
