@@ -6,7 +6,8 @@
 
 **Application:** Sinal Verde: Simulado Detran
 **Google Play identifier:** `com.talero.sinalverde`
-**Data controller:** Talero
+**Data controller:** Leu Krasouski, trading as Talero Apps
+**Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
 **Contact:** talero.dev@gmail.com
 **Public address of this policy:** https://github.com/talero-dev/sinalverde-privacy-policy
 
@@ -34,6 +35,11 @@ This policy explains how the **Sinal Verde: Simulado Detran** application handle
 data. It applies to the Android application distributed on Google Play under the
 identifier `com.talero.sinalverde` and to no other service.
 
+Sinal Verde is published by **Leu Krasouski, trading as Talero Apps**, a developer
+established in Warsaw, Poland, in the European Union. In this policy, "we", "us" and
+"Talero Apps" refer to Leu Krasouski. Our postal address is available on request at
+**talero.dev@gmail.com**.
+
 Sinal Verde is an **independent study application**. It has **no affiliation** with
 Senatran, with the Ministério dos Transportes, with any state DETRAN or with any other
 public body. It does not issue, query or modify official documents.
@@ -45,7 +51,7 @@ public body. It does not issue, query or modify official documents.
 
 ## 2. What we collect: nothing
 
-We, Talero, **do not collect, receive or store any personal data about
+We, Talero Apps, **do not collect, receive or store any personal data about
 you**. There is no server of ours: Sinal Verde has no backend of its own.
 
 The application has **no accounts and no login**. We neither ask for nor have access
@@ -242,10 +248,17 @@ withdraw consent at any time — without affecting what was already done on that
   art. 6(1)(f) for measurement and non-personalised ads, art. 6(1)(a) for personalised
   ads and notifications.
 - The UMP form (section 6) is the consent and withdrawal mechanism.
-- You may complain to your national data protection authority. The European list is at
+- You may complain to the Polish supervisory authority, the President of the Personal
+  Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, UODO,
+  <https://uodo.gov.pl>), or to the data protection authority of your own EU/EEA
+  country. The European list is at
   <https://www.edpb.europa.eu/about-edpb/about-edpb/members_en>; in the United Kingdom,
   the ICO: <https://ico.org.uk>.
 - We carry out no profiling with legal effects on you.
+- The controller, Leu Krasouski (Talero Apps), is established in the European Union
+  (Poland), so no EU representative under Art. 27 GDPR is needed. We have not
+  appointed a representative in the United Kingdom under Art. 27 UK GDPR; you can
+  contact us directly at **talero.dev@gmail.com**.
 
 ### 8.2 United States
 
@@ -322,13 +335,17 @@ Material changes will be announced inside the application.
 
 Questions, requests to exercise your rights, or complaints:
 
-**Data controller:** Talero
+**Data controller:** Leu Krasouski, trading as Talero Apps
+**Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
 **Privacy contact:** talero.dev@gmail.com
 
 ---
 
-**Last updated: November 10, 2026**
-**Document version: 1.0.0 — corresponds to application version 1.0.0 (versionCode 10000)**
+**Last updated: December 3, 2026**
+**Document version: 1.0.1 — corresponds to application version 1.0.0 (versionCode 10000)**
+
+Changes in version 1.0.1 (December 3, 2026): operator identity stated: Leu Krasouski
+(Talero Apps), Warsaw, Poland; no change to data processing.
 
 ---
 
@@ -336,7 +353,8 @@ Questions, requests to exercise your rights, or complaints:
 
 **Aplicativo:** Sinal Verde: Simulado Detran
 **Identificador na Google Play:** `com.talero.sinalverde`
-**Responsável pelo tratamento (controlador):** Talero
+**Responsável pelo tratamento (controlador):** Leu Krasouski, que atua sob o nome comercial Talero Apps
+**Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
 **Contato:** talero.dev@gmail.com
 **Endereço público desta política:** https://github.com/talero-dev/sinalverde-privacy-policy
 
@@ -364,6 +382,11 @@ Esta política explica como o aplicativo **Sinal Verde: Simulado Detran** trata 
 Ela vale para o aplicativo Android distribuído na Google Play sob o identificador
 `com.talero.sinalverde` e para nenhum outro serviço.
 
+O Sinal Verde é publicado por **Leu Krasouski, que atua sob o nome comercial Talero
+Apps**, desenvolvedor estabelecido em Varsóvia, Polônia, na União Europeia. Nesta
+política, "nós" e "Talero Apps" se referem a Leu Krasouski. Nosso endereço postal está
+disponível mediante solicitação em **talero.dev@gmail.com**.
+
 O Sinal Verde é um **aplicativo independente de estudo**. Ele **não tem vínculo** com
 o Senatran, com o Ministério dos Transportes, com nenhum DETRAN estadual nem com
 qualquer outro órgão público. Ele não emite, consulta nem altera documentos oficiais.
@@ -374,7 +397,7 @@ qualquer outro órgão público. Ele não emite, consulta nem altera documentos 
 
 ## 2. O que nós coletamos: nada
 
-Nós, Talero, **não coletamos, não recebemos e não armazenamos
+Nós, da Talero Apps, **não coletamos, não recebemos e não armazenamos
 nenhum dado pessoal seu**. Não existe servidor nosso: o Sinal Verde não tem backend
 próprio.
 
@@ -579,10 +602,17 @@ consentimento a qualquer momento — sem prejuízo do que já foi feito com base
   app, art. 6(1)(f) para medição e anúncios não personalizados, art. 6(1)(a) para
   anúncios personalizados e notificações.
 - O formulário do UMP (seção 6) é o mecanismo de consentimento e de retirada.
-- Você pode reclamar à autoridade de proteção de dados do seu país. A lista europeia
-  está em <https://www.edpb.europa.eu/about-edpb/about-edpb/members_en>; no Reino
+- Você pode reclamar à autoridade de controle polonesa, o Presidente do Escritório de
+  Proteção de Dados Pessoais (Prezes Urzędu Ochrony Danych Osobowych, UODO,
+  <https://uodo.gov.pl>), ou à autoridade de proteção de dados do seu próprio país da
+  UE/EEE. A lista europeia está em
+  <https://www.edpb.europa.eu/about-edpb/about-edpb/members_en>; no Reino
   Unido, o ICO: <https://ico.org.uk>.
 - Não realizamos definição de perfil com efeitos jurídicos sobre você.
+- O controlador, Leu Krasouski (Talero Apps), está estabelecido na União Europeia
+  (Polônia); por isso, não é necessário um representante na UE nos termos do art. 27
+  do GDPR. Não designamos representante no Reino Unido nos termos do art. 27 do
+  UK GDPR; você pode falar diretamente conosco pelo e-mail **talero.dev@gmail.com**.
 
 ### 8.2 Estados Unidos
 
@@ -664,10 +694,14 @@ aplicativo.
 
 Dúvidas, pedidos de exercício de direitos ou reclamações:
 
-**Controlador dos dados:** Talero
+**Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps
+**Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
 **Contato de privacidade:** talero.dev@gmail.com
 
 ---
 
-**Última atualização: 10 de novembro de 2026**
-**Versão do documento: 1.0.0 — corresponde à versão 1.0.0 (versionCode 10000) do aplicativo**
+**Última atualização: 3 de dezembro de 2026**
+**Versão do documento: 1.0.1 — corresponde à versão 1.0.0 (versionCode 10000) do aplicativo**
+
+Alterações na versão 1.0.1 (3 de dezembro de 2026): identidade do operador informada:
+Leu Krasouski (Talero Apps), Varsóvia, Polônia; nenhuma mudança no tratamento de dados.
