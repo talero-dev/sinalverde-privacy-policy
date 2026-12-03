@@ -6,8 +6,8 @@
 
 **Application:** Sinal Verde: Simulado Detran
 **Google Play identifier:** `com.talero.sinalverde`
-**Data controller:** Leu Krasouski, trading as Talero Apps
-**Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+**Data controller:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009)
+**Address:** ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland
 **Contact:** talero.dev@gmail.com
 **Public address of this policy:** https://github.com/talero-dev/sinalverde-privacy-policy
 
@@ -35,10 +35,11 @@ This policy explains how the **Sinal Verde: Simulado Detran** application handle
 data. It applies to the Android application distributed on Google Play under the
 identifier `com.talero.sinalverde` and to no other service.
 
-Sinal Verde is published by **Leu Krasouski, trading as Talero Apps**, a developer
-established in Warsaw, Poland, in the European Union. In this policy, "we", "us" and
-"Talero Apps" refer to Leu Krasouski. Our postal address is available on request at
-**talero.dev@gmail.com**.
+Sinal Verde is published by **Leu Krasouski, trading as Talero Apps** (sole trader
+registered in Poland, NIP 9522253012, REGON 527911009), a developer established in
+Warsaw, Poland, in the European Union. In this policy, "we", "us" and "Talero Apps"
+refer to Leu Krasouski. Our postal address is ul. Mieczysława Pożaryskiego 65,
+04-632 Warszawa, Poland, and our email is **talero.dev@gmail.com**.
 
 Sinal Verde is an **independent study application**. It has **no affiliation** with
 Senatran, with the Ministério dos Transportes, with any state DETRAN or with any other
@@ -335,8 +336,8 @@ Material changes will be announced inside the application.
 
 Questions, requests to exercise your rights, or complaints:
 
-**Data controller:** Leu Krasouski, trading as Talero Apps
-**Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+**Data controller:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009)
+**Address:** ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland
 **Privacy contact:** talero.dev@gmail.com
 
 ---
@@ -345,7 +346,8 @@ Questions, requests to exercise your rights, or complaints:
 **Document version: 1.0.1 — corresponds to application version 1.0.0 (versionCode 10000)**
 
 Changes in version 1.0.1 (December 3, 2026): operator identity stated: Leu Krasouski
-(Talero Apps), Warsaw, Poland; no change to data processing.
+(Talero Apps), sole trader registered in Poland, NIP 9522253012, REGON 527911009,
+ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland; no change to data processing.
 
 ---
 
@@ -353,8 +355,8 @@ Changes in version 1.0.1 (December 3, 2026): operator identity stated: Leu Kraso
 
 **Aplicativo:** Sinal Verde: Simulado Detran
 **Identificador na Google Play:** `com.talero.sinalverde`
-**Responsável pelo tratamento (controlador):** Leu Krasouski, que atua sob o nome comercial Talero Apps
-**Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
+**Responsável pelo tratamento (controlador):** Leu Krasouski, que atua sob o nome comercial Talero Apps (empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009)
+**Endereço:** ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia
 **Contato:** talero.dev@gmail.com
 **Endereço público desta política:** https://github.com/talero-dev/sinalverde-privacy-policy
 
@@ -383,9 +385,11 @@ Ela vale para o aplicativo Android distribuído na Google Play sob o identificad
 `com.talero.sinalverde` e para nenhum outro serviço.
 
 O Sinal Verde é publicado por **Leu Krasouski, que atua sob o nome comercial Talero
-Apps**, desenvolvedor estabelecido em Varsóvia, Polônia, na União Europeia. Nesta
-política, "nós" e "Talero Apps" se referem a Leu Krasouski. Nosso endereço postal está
-disponível mediante solicitação em **talero.dev@gmail.com**.
+Apps** (empresário individual registrado na Polônia, NIP 9522253012, REGON
+527911009), desenvolvedor estabelecido em Varsóvia, Polônia, na União Europeia. Nesta
+política, "nós" e "Talero Apps" se referem a Leu Krasouski. Nosso endereço postal é
+ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia, e nosso e-mail é
+**talero.dev@gmail.com**.
 
 O Sinal Verde é um **aplicativo independente de estudo**. Ele **não tem vínculo** com
 o Senatran, com o Ministério dos Transportes, com nenhum DETRAN estadual nem com
@@ -694,8 +698,8 @@ aplicativo.
 
 Dúvidas, pedidos de exercício de direitos ou reclamações:
 
-**Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps
-**Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
+**Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps (empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009)
+**Endereço:** ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia
 **Contato de privacidade:** talero.dev@gmail.com
 
 ---
@@ -704,4 +708,6 @@ Dúvidas, pedidos de exercício de direitos ou reclamações:
 **Versão do documento: 1.0.1 — corresponde à versão 1.0.0 (versionCode 10000) do aplicativo**
 
 Alterações na versão 1.0.1 (3 de dezembro de 2026): identidade do operador informada:
-Leu Krasouski (Talero Apps), Varsóvia, Polônia; nenhuma mudança no tratamento de dados.
+Leu Krasouski (Talero Apps), empresário individual registrado na Polônia, NIP 9522253012,
+REGON 527911009, ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia; nenhuma
+mudança no tratamento de dados.
